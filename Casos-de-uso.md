@@ -1,6 +1,6 @@
-**Formulário de Casos de Uso**
+**#Formulário de Casos de Uso**
 
-|Caso de Uso|<h1>**E1 - Adicionar Aluno**</h1>|
+|Caso de Uso|<h2>**E1 - Adicionar Aluno**</h2>|
 | :- | :- |
 |Descrição|Registra dados do aluno no sistema|
 |<p>Ator(es)</p><p></p>|<p>Primário: Secretário</p><p>Secundário:Aluno, Professor</p>|
@@ -16,7 +16,7 @@
 
 
 
-|Caso de Uso|<h1>**E2 - Buscar Aluno**</h1>|
+|Caso de Uso|<h2>**E2 - Buscar Aluno**</h2>|
 | :- | :- |
 |Descrição|Pesquisa por alunos cadastrados no sistema|
 |Ator(es)|Primário: Secretário|
@@ -31,7 +31,7 @@
 
 
 
-|Caso de Uso|<h1>**E3 – Atualizar Aluno**</h1>|
+|Caso de Uso|<h2>**E3 – Atualizar Aluno**</h2>|
 | :- | :- |
 |Descrição|Atualiza os dados pessoais de um aluno previamente cadastrado no sistema.|
 |<p>Ator(es)</p><p></p>|<p>Primário: Secretário</p><p>Secundário:Aluno, Professor</p>|
@@ -44,7 +44,7 @@
 |Pós-condições||
 |Requisitos não-funcionais relacionados|<p>E1-1. Usabilidade</p><p>E1-2. Confiabilidade</p>|
 
-|Caso de Uso|<h1>**E4 - Adicionar Professor**</h1>|
+|Caso de Uso|<h2>**E4 - Adicionar Professor**</h2>|
 | :- | :- |
 |Descrição|Registra um professor no sistema|
 |<p>Ator(es)</p><p></p>|<p>Primário: Secretário</p><p>Secundário: Professor</p>|
@@ -59,7 +59,7 @@
 
 
 
-|Caso de Uso|<h1>**E5 - Buscar Professor**</h1>|
+|Caso de Uso|<h2>**E5 - Buscar Professor**</h2>|
 | :- | :- |
 |Descrição|Pesquisa por professores cadastrados no sistema|
 |Ator(es)|Primário: Secretário|
@@ -74,7 +74,7 @@
 
 
 
-|Caso de Uso|<h1>**E6 – Atualizar Professor**</h1>|
+|Caso de Uso|<h2>**E6 – Atualizar Professor**</h2>|
 | :- | :- |
 |Descrição|Atualiza os dados pessoais de um professor previamente cadastrado no sistema.|
 |<p>Ator(es)</p><p></p>|<p>Primário: Secretário</p><p>Secundário: Professor</p>|
@@ -89,7 +89,7 @@
 
 
 
-|Caso de Uso|<h1>**E7 - Adicionar Entidade**</h1>|
+|Caso de Uso|<h2>**E7 - Adicionar Entidade**</h2>|
 | :- | :- |
 |Descrição|Registra uma Entidade no sistema|
 |Ator(es)|Primário: Secretário|
@@ -104,7 +104,7 @@
 
 
 
-|Caso de Uso|<h1>**E8 - Buscar Entidade**</h1>|
+|Caso de Uso|<h2>**E8 - Buscar Entidade**</h2>|
 | :- | :- |
 |Descrição|Pesquisa por entidades cadastradas no sistema|
 |Ator(es)|Primário: Secretário|
@@ -118,7 +118,7 @@
 |Requisitos não-funcionais relacionados|<p>E1-1. Performance</p><p></p>|
 
 
-|Caso de Uso|<h1>**E9 – Atualizar Entidade**</h1>|
+|Caso de Uso|<h2>**E9 – Atualizar Entidade**</h2>|
 | :- | :- |
 |Descrição|Atualiza os dados de uma Entidade previamente cadastrada no sistema.|
 |Ator(es)|Primário: Secretário|
