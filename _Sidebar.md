@@ -5,4 +5,6 @@
 > **4.[Requisitos funcionais](https://github.com/FelipeOka/Sistema-de-Judocas/wiki/Requisitos-funcionais)**<br>
 > **5.[Requisitos não funcionais](https://github.com/FelipeOka/Sistema-de-Judocas/wiki/Requisitos-n%C3%A3o-funcionais)**<br>
 
+## Diagramas:
+
 ## Testes:
