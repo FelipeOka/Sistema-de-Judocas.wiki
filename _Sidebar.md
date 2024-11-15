@@ -6,5 +6,9 @@
 > **5.[Requisitos não funcionais](https://github.com/FelipeOka/Sistema-de-Judocas/wiki/Requisitos-n%C3%A3o-funcionais)**<br>
 
 ## Diagramas:
-
+> 1.[Diagrama de classes](https://github.com/FelipeOka/Sistema-de-Judocas/wiki/Diagrama-de-Casos-de-Uso)
+> 2.Diagrama de domínio
+> 3.Diagrama de caso de uso
+> 4.Diagrama de domínio
+> 5.Diagrama
 ## Testes:
