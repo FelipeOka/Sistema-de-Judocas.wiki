@@ -1,4 +1,4 @@
-#**Formulário de Casos de Uso**
+**<h2>Formulário de Casos de Uso<h2>**
 
 |Caso de Uso|<h2>**E1 - Adicionar Aluno**</h2>|
 | :- | :- |
