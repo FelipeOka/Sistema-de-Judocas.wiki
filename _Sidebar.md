@@ -9,7 +9,7 @@
 > **1. [Casos de uso](https://github.com/FelipeOka/Sistema-de-Judocas/wiki/Casos-de-uso)**
 
 ## Diagramas:
-> 1. [Diagrama de classes](https://github.com/FelipeOka/Sistema-de-Judocas/wiki/Diagrama-de-Casos-de-Uso)<br>
+> 1. [Diagrama de classes](https://github.com/FelipeOka/Sistema-de-Judocas/wiki/Diagrama-de-Classe)<br>
 > 2. [Diagrama de casos de uso](https://github.com/FelipeOka/Sistema-de-Judocas/wiki/Diagrama-de-Casos-de-Uso)<br>
 > 3. [Diagrama de domínio](https://github.com/FelipeOka/Sistema-de-Judocas/wiki/Diagrama-de-Dominio)<br>
 ## Testes:
