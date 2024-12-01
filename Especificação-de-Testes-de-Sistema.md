@@ -21,33 +21,23 @@
 
 #### Casos de Teste
 
-| **Identificador do Caso de Teste:** |        |
-|:---------|:---------|
-| Pré-condições: |  |
-| Ações do usuário: |  |
-| Pós-condições: |  |
+| **Identificador do Caso de Teste:** | CSUE1 - Adicionar Aluno - Cenário 01  |
+|:------------------------------------|:-------|
+| **Pré-condições:**                  |        |
+| **Ações do usuário:**               | 1. Certificar que o aluno não esteja previamente cadastrado<br>2. Executar o teste:<br> &nbsp;&nbsp;&nbsp;- Inserir os dados válidos<br> &nbsp;&nbsp;&nbsp;- Clicar no botão "Confirmar cadastro"<br>3. Verificar se a filiação do aluno foi confirmada e o número de filiado foi gerado |
+| **Pós-condições:**                  |        |
 
+| **Identificador do Caso de Teste:** | CSUE1 - Adicionar Aluno - Cenário 02  |
+|:------------------------------------|:-------|
+| **Pré-condições:**                  |        |
+| **Ações do usuário:**               | 1. Certificar que o aluno não esteja previamente cadastrado<br>2. Executar o teste fornecendo dados inválidos do aluno:<br> &nbsp;&nbsp;&nbsp;- Inserir dados inválidos.<br> &nbsp;&nbsp;&nbsp;- Clicar no botão "Confirmar cadastro"<br>3. Verificar se o sistema alerta sobre o erro e solicitou os dados válidos |
+| **Pós-condições:**                  |        |
 
-##### Cenário 1
-1. Certificar que o aluno não esteja previamente cadastrado
-2. Executar o teste:
-   1. Inserir os dados válidos
-   2. Clicar no botão "Confirmar cadastro"
-3. Verificar se a filiação do aluno foi confirmada e o número de filiado foi gerado
-
-##### Cenário 2
-1. Certificar que o aluno não esteja previamente cadastrado
-2. Executar o teste fornecendo dados inválidos do aluno:
-   1. Inserir dados inválidos.
-   2. Clicar no botão "Confirmar cadastro"
-3. Verificar se o sistema alerta sobre o erro e solicitou os dados válidos
-
-##### Cenário 3
-1. Certificar que o aluno não esteja previamente cadastrado
-2. Executar o teste com dados obrigatórios do aluno incompletos:
-   1. Inserir dados incompletos
-   2. Clicar no botão "Confirmar cadastro"
-3. Verificar se o sistema informou que os dados obrigatórios não foram fornecidos e solicitou o preenchimento dos mesmos
+| **Identificador do Caso de Teste:** | CSUE1 - Adicionar Aluno - Cenário 03 |
+|:------------------------------------|:-------|
+| **Pré-condições:**                  |        |
+| **Ações do usuário:**               | 1. Certificar que o aluno não esteja previamente cadastrado<br>2. Executar o teste com dados obrigatórios do aluno incompletos:<br> &nbsp;&nbsp;&nbsp;- Inserir dados incompletos<br> &nbsp;&nbsp;&nbsp;- Clicar no botão "Confirmar cadastro"<br>3. Verificar se o sistema informou que os dados obrigatórios não foram fornecidos e solicitou o preenchimento dos mesmos |
+| **Pós-condições:**                  |        |
 
 ### 2.2. CSUE2 - Buscar Alunos
 
@@ -68,27 +58,17 @@
 
 #### Casos de Teste
 
-| **Identificador do Caso de Teste:** |        |
-|:---------|:---------|
-| Pré-condições: |  |
-| Ações do usuário: |  |
-| Pós-condições: |  |
+| **Identificador do Caso de Teste:** | CSUE2 - Buscar Aluno - Cenário 01 |
+|:------------------------------------|:-------|
+| **Pré-condições:**                  |        |  
+| **Ações do usuário:**               | 1. Certificar que o aluno esteja cadastrado<br>2. Executar o teste com dados válidos:<br> &nbsp;&nbsp;&nbsp;- Inserir os dados do aluno<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Buscar"<br>3. Verificar se o sistema exibiu a lista dos possíveis alunos |
+| **Pós-condições:**                  |        |  
 
-
-#### Cenário 01
-
-1. Certificar que o aluno esteja cadastrado
-2. Executar o teste com dados válidos:
-   1. Inserir os dados do aluno
-   2. Clicar no botão "Buscar"
-3. Verificar se o sistema exibiu a lista dos possíveis alunos
-
-#### Cenário 02
-1. Buscar por um aluno inexistente
-2. Executar o teste: 
-   1. Inserir dados de um aluno não cadastrado
-   2. Clicar no botão "Buscar"
-3. Verificar se o sistema informa que o aluno não foi encontrado
+| **Identificador do Caso de Teste:** | CSUE2 - Buscar Aluno - Cenário 02 |
+|:------------------------------------|:-------|
+| **Pré-condições:**                  |        |
+| **Ações do usuário:**               | 1. Buscar por um aluno inexistente<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir dados de um aluno não cadastrado<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Buscar"<br>3. Verificar se o sistema informa que o aluno não foi encontrado |
+| **Pós-condições:**                  |        |
 
 
 ### 2.3. CSUE3 - Atualizar Aluno
@@ -108,15 +88,27 @@
 | **Cenários** | **Cenário 01** | **Cenário 02** | **Cenário 03** | **Cenário 04** |      
 |:----------|:---------|:----------|:----------|:----------|
 | Dados do Aluno | Localizado e válido | Não localizado | Inválido | Faltando |
-| Pós-condição | Acesso Atualizado | Procura o aluno com os dados conhecidos| Erro: dados inválidos <br> Sistema solicita a correção | Erro: faltando dados <br> Sistema solicita o preenchimento dos dados obrigatórios |
+| Pós-condição | Acesso Atualizado | Procura o aluno com os dados conhecidos | Erro: dados inválidos <br> Sistema solicita a correção | Erro: faltando dados <br> Sistema solicita o preenchimento dos dados obrigatórios |
 
 #### Casos de Teste
 
-| **Identificador do Caso de Teste:** |        |
-|:---------|:---------|
-| Pré-condições: |  |
-| Ações do usuário: |  |
-| Pós-condições: |  |
+| **Identificador do Caso de Teste:** | CSUE3 - Atualizar Aluno - Cenário 01 |
+|:------------------------------------|:-------------------------------------|
+| **Pré-condições:**                  | Nada                                |
+| **Ações do usuário:**               | 1. Certificar que o aluno esteja cadastrado<br>2. Executar o teste:<br>  1. Inserir o N° de registro do aluno<br>   2. Atualizar com os novos dados do aluno<br>   3. Clicar no botão "Atualizar Dados"<br>3. Verificar se o sistema atualizou os dados do aluno |
+| **Pós-condições:**                  | Nada                                |
+
+| **Identificador do Caso de Teste:** | CSUE3 - Buscar Aluno - Cenário 02 |
+|:------------------------------------|:---------------------------------|
+| **Pré-condições:**                  | Nada                            |
+| **Ações do usuário:**               | 1. Certificar que o aluno esteja cadastrado<br>2. Executar o teste:<br>   1. Clicar no botão "Procurar Aluno"<br>   2. Inserir dados já conhecidos acerca do aluno<br>   3. Clicar no botão "Buscar"<br>3. Verificar se o sistema exibe uma lista dos possíveis alunos à procura |
+| **Pós-condições:**                  | Nada                            |
+
+| **Identificador do Caso de Teste:** | CSUE3 - Atualizar Aluno - Cenário 03 |
+|:------------------------------------|:-------------------------------------|
+| **Pré-condições:**                  | Nada                                |
+| **Ações do usuário:**               | 1. Certificar que o aluno esteja cadastrado<br>2. Executar o teste:<br>   1. Inserir o N° de registro do aluno<br>   2. Inserir dados inválidos<br>   3. Clicar no botão "Atualizar Dados"<br>3. Verificar se o sistema alerta sobre o erro e solicitou a correção dos dados inseridos |
+| **Pós-condições:**                  | Nada                                |
 
 
 #### Cenário 01
