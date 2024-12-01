@@ -158,3 +158,31 @@
    3. Clicar em "Atualizar Dados"
 3. Verificar se o sistema alerta sobre o erro e solicita os dados obrigatórios
 
+
+### 2.4. CSU | E4 - Adicionar Professor
+
+#### Tabela de Cenários
+
+| **Cenários** | **Sequência de Fluxos**              |                       |            
+|:-------------|:------------------------------------:|:---------------------:|
+| Cenário 01   | Fluxo principal                      |                       |
+| Cenário 02   | Fluxo principal                      | Fluxo alternativo 4.4.a |
+| Cenário 03   | Fluxo principal                      | Fluxo alternativo 7.a |
+| Cenário 04   | Fluxo principal                      | Fluxo alternativo 7.b |
+
+
+#### Tabela de Decisão
+
+| **Cenários** | **Cenário 01** | **Cenário 02** | **Cenário 03** | **Cenário 04** |      
+|:----------|:---------|:----------|:----------|:----------|
+| Dados do Aluno | Válido | Válido | Inválido | Faltando |
+| Pós-condição | Atualizado | O secretário busca pelo aluno em uma lista <br> Atualizado | Erro: dados inválidos <br> Sistema solicita a correção | Erro: faltando dados <br> Sistema solicita o preenchimento dos campos obrigatórios |
+
+#### Casos de Teste
+
+| **Identificador do Caso de Teste:** |        |
+|:---------|:---------|
+| Pré-condições: |  |
+| Ações do usuário: |  |
+| Pós-condições: |  |
+
