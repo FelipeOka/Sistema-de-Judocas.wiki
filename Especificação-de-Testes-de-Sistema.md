@@ -67,7 +67,7 @@
 | **Cenários** | **Cenário 01** | **Cenário 02** |            
 |:----------|:---------|:----------|
 | Dados do Aluno | Encontrados | Não encontrados |
-| Pós-condição | Recebe uma lista de alunos |Erro: Não foi encontrado nenhum aluno <br> O sistema retorna à tela de busca de alunos |
+| Pós-condição | Exibe dados do aluno |Erro: Não foi encontrado nenhum aluno <br> O sistema solicita uma nova busca |
 
 #### Casos de Teste
 
@@ -110,8 +110,8 @@
 
 | **Cenários** | **Cenário 01** | **Cenário 02** | **Cenário 03** | **Cenário 04** |      
 |:----------|:---------|:----------|:----------|:----------|
-| Dados do Aluno | Válido | Válido | Inválido | Faltando |
-| Pós-condição | Atualizado | O secretário busca pelo aluno em uma lista <br> Atualizado | Erro: dados inválidos <br> Sistema solicita a correção | Erro: faltando dados <br> Sistema solicita o preenchimento dos campos obrigatórios |
+| Dados do Aluno | Localizado e válido | Não localizado | Inválido | Faltando |
+| Pós-condição | Acesso Atualizado | Procura o aluno com os dados conhecidos| Erro: dados inválidos <br> Sistema solicita a correção | Erro: faltando dados <br> Sistema solicita o preenchimento dos campos obrigatórios |
 
 #### Casos de Teste
 
@@ -174,9 +174,9 @@
 #### Tabela de Decisão
 
 | **Cenários** | **Cenário 01** | **Cenário 02** | **Cenário 03** | **Cenário 04** |      
-|:----------|:---------|:----------|:----------|:----------|
-| Dados do Aluno | Válido | Válido | Inválido | Faltando |
-| Pós-condição | Atualizado | O secretário busca pelo aluno em uma lista <br> Atualizado | Erro: dados inválidos <br> Sistema solicita a correção | Erro: faltando dados <br> Sistema solicita o preenchimento dos campos obrigatórios |
+|:-------------|:---------------|:---------------|:---------------|:---------------|
+| Dados do Aluno | Encontrados e válidos | Não Encontrados | Inválido | Faltando |
+| Pós-condição | Professor adicionado | Erro: professor não encontrado | Erro: dados inválidos <br> Sistema solicita a correção | Erro: faltando dados <br> Sistema solicita o preenchimento dos campos obrigatórios |
 
 #### Casos de Teste
 
