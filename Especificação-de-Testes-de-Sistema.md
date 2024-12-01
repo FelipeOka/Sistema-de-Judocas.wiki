@@ -17,7 +17,7 @@
 | **Cenários** | **Cenário 01** | **Cenário 02** | **Cenário 03** |           
 |:----------|:---------|:----------|:----------|
 | Dados do Aluno | Válido | Inválido | Faltando |
-| Pós-condição | Cadastrado | Erro: dados inválidos <br> Solicitar correção | Erro: faltando dados <br> Solicitar preenchimento dos campos obrigatórios |
+| Pós-condição | Cadastrado | Erro: dados inválidos <br> Sistema solicita a correção | Erro: faltando dados <br> Sistema solicita o preenchimento dos campos obrigatórios |
 
 #### Casos de Teste
 
@@ -31,25 +31,25 @@
 ##### Cenário 1
 1. Certificar que o aluno não esteja previamente cadastrado
 2. Realizar o teste fornecendo dados válidos do aluno:
-   - Verificar se os campos estão vazios
-   - Inserir os dados
-   - Clicar no botão "Confirmar cadastro"
+   1. Verificar se os campos estão vazios
+   2. Inserir os dados
+   3. Clicar no botão "Confirmar cadastro"
 3. Validar se a filiação do aluno foi confirmada e o número de filiado foi gerado
 
 ##### Cenário 2
 1. Certificar que o aluno não esteja previamente cadastrado
 2. Realizar o teste fornecendo dados inválidos do aluno:
-   - Verificar se os campos estão vazios
-   - Inserir dados inválidos.
-   - Clicar no botão "Confirmar cadastro"
+   1. Verificar se os campos estão vazios
+   2. Inserir dados inválidos.
+   3. Clicar no botão "Confirmar cadastro"
 3. Validar se foi exibida uma mensagem de erro solicitando dados válidos
 
 ##### Cenário 3
 1. Certificar que o aluno não esteja previamente cadastrado.
 2. Realizar o teste com dados obrigatórios do aluno incompletos:
-   - Verificar se os campos estão vazios
-   - Inserir dados incompletos.
-   - Clicar no botão "Confirmar cadastro"
+   1. Verificar se os campos estão vazios
+   2. Inserir dados incompletos.
+   3. Clicar no botão "Confirmar cadastro"
 3. Validar se foi exibida uma mensagem de erro solicitando o preenchimento completo dos dados obrigatórios
 
 ### 2.2. CSU | E2 - Buscar Alunos
@@ -80,17 +80,81 @@
 
 #### Cenário 01
 
-1. Confirmar que o aluno já esteja cadastrado
+1. Confirmar que o aluno esteja cadastrado
 2. Executar o teste com dados válidos:
-   - Inserir os dados do aluno
-   - Clicar no botão "Buscar"
+   1. Inserir os dados do aluno
+   2. Clicar no botão "Buscar"
 3. Verificar se o sistema exibiu a lista dos possíveis alunos
 
 #### Cenário 02
 1. Buscar um aluno inexistente
 2. Executar o teste: 
-   - Inserir dados de um aluno não cadastrado
-   - Clicar no botão "Buscar"
+   1. Inserir dados de um aluno não cadastrado
+   2. Clicar no botão "Buscar"
 3. Verificar se o sistema informa que o aluno não foi encontrado
 
+
+### 2.3. CSU | E3 - Atualizar Aluno
+
+#### Tabela de Cenários
+
+| **Cenários** | **Sequência de Fluxos**              |                       |            
+|:-------------|:------------------------------------:|:---------------------:|
+| Cenário 01   | Fluxo principal                      |                       |
+| Cenário 02   | Fluxo principal                      | Fluxo alternativo 3.a |
+| Cenário 03   | Fluxo principal                      | Fluxo alternativo 6.a |
+| Cenário 04   | Fluxo principal                      | Fluxo alternativo 6.b |
+
+
+#### Tabela de Decisão
+
+| **Cenários** | **Cenário 01** | **Cenário 02** | **Cenário 03** | **Cenário 04** |      
+|:----------|:---------|:----------|:----------|:----------|
+| Dados do Aluno | Válido | Válido | Inválido | Faltando |
+| Pós-condição | Atualizado | O secretário busca pelo aluno em uma lista <br> Atualizado | Erro: dados inválidos <br> Sistema solicita a correção | Erro: faltando dados <br> Sistema solicita o preenchimento dos campos obrigatórios |
+
+#### Casos de Teste
+
+| **Identificador do Caso de Teste:** |        |
+|:---------|:---------|
+| Pré-condições: |  |
+| Ações do usuário: |  |
+| Pós-condições: |  |
+
+
+#### Cenário 01
+
+1. Confirmar que o aluno esteja cadastrado
+2. Executar o teste: 
+   1. Inserir o N° de registro
+   2. Clicar no botão "Buscar"
+   3. Atualizar com os novos dados do aluno
+   4. Clicar no botão "Atualizar Dados"
+3. Verificar se o sistema atualizou os dados do aluno
+
+#### Cenário 02
+
+1. Confirmar que o aluno esteja cadastrado
+2. Executar o teste: 
+   1. Clicar no botão "Procurar Aluno"
+   2. Inserir dados já conhecidos acerca do aluno
+   3. Clicar no botão "Buscar"
+3. Verificar se o sistema exibe uma lista dos possíveis alunos à procura
+
+#### Cenário 03 
+
+1. Confirmar que o aluno esteja cadastrado
+2. Executar o teste: 
+   1. Inserir dados inválidos
+   2. Clicar no botão "Atualizar dados"
+3. Verificar se o sistema alerta sobre o erro e solicita a correção dos dados inseridos
+
+#### Cenário 04
+
+1. Confirmar que o aluno esteja cadastrado
+2. Executar o teste:
+   1. Inserir número de registro do aluno
+   2. Não inserir os dados obrigatórios
+   3. Clicar em "Atualizar Dados"
+3. Verificar se o sistema alerta sobre o erro e solicita os dados obrigatórios
 
