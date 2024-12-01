@@ -23,9 +23,9 @@
 
 | **Identificador do Caso de Teste:** | CSUE1 - Adicionar Aluno - Cenário 01  |
 |:------------------------------------|:-------|
-| **Pré-condições:**                  |        |
-| **Ações do usuário:**               | 1. Certificar que o aluno não esteja previamente cadastrado<br>2. Executar o teste:<br> &nbsp;&nbsp;&nbsp;- Inserir os dados válidos<br> &nbsp;&nbsp;&nbsp;- Clicar no botão "Confirmar cadastro"<br>3. Verificar se a filiação do aluno foi confirmada e o número de filiado foi gerado |
-| **Pós-condições:**                  |        |
+| **Pré-condições:**                  | 1. Certificar que o aluno não esteja previamente cadastrado       |
+| **Ações do usuário:**               | 1. Executar o teste:<br> &nbsp;&nbsp;&nbsp;- Inserir os dados válidos<br> &nbsp;&nbsp;&nbsp;- Clicar no botão "Confirmar cadastro" |
+| **Pós-condições:**                  | 3. Verificar se a filiação do aluno foi confirmada e o número de filiado foi gerado       |
 
 | **Identificador do Caso de Teste:** | CSUE1 - Adicionar Aluno - Cenário 02  |
 |:------------------------------------|:-------|
