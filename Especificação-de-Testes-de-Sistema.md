@@ -1,6 +1,8 @@
-## 1. Teste de Casos de Uso
+## 1. Especificação de Testes de Sistema
 
-### 1.1. CSU | E1 - Adicionar Aluno
+## 2. Teste de Casos de Uso
+
+### 2.1. CSU | E1 - Adicionar Aluno
 
 #### Tabela de Cenários
 
