@@ -13,3 +13,5 @@
 > 2. [Diagrama de casos de uso](https://github.com/FelipeOka/Sistema-de-Judocas/wiki/Diagrama-de-Casos-de-Uso)<br>
 > 3. [Diagrama de domínio](https://github.com/FelipeOka/Sistema-de-Judocas/wiki/Diagrama-de-Dominio)<br>
 ## Testes:
+
+> 1. [Especificação de Teste de Sistema](https://github.com/FelipeOka/Sistema-de-Judocas/wiki/Especificação-de-Testes-de-Sistema)<br> 
