@@ -174,7 +174,7 @@
 
 | **Cenários** | **Cenário 01** | **Cenário 02** | **Cenário 03** | **Cenário 04** |      
 |:-------------|:---------------|:---------------|:---------------|:---------------|
-| Dados do Aluno | Encontrados e válidos | Não Encontrados | Inválido | Faltando |
+| Dados do Professor | Encontrados e válidos | Não Encontrados | Inválido | Faltando |
 | Pós-condição | Professor adicionado | Erro: professor não encontrado | Erro: dados inválidos <br> Sistema solicita a correção | Erro: faltando dados <br> Sistema solicita o preenchimento dos campos obrigatórios |
 
 #### Casos de Teste
@@ -233,7 +233,7 @@
 
 | **Cenários** | **Cenário 01** | **Cenário 02** |            
 |:----------|:---------|:----------|
-| Dados do Aluno | Encontrados | Não encontrados |
+| Dados do Professor | Encontrados | Não encontrados |
 | Pós-condição | Exibe dados do professor |Erro: Não foi encontrado nenhum professor <br> O sistema solicita uma nova busca |
 
 #### Casos de Teste
