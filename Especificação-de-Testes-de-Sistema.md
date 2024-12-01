@@ -222,7 +222,6 @@
 
 ### 2.5. CSU | E5 - Buscar Professor
 
-
 #### Tabela de Cenários
 
 | **Cenários** | **Sequência de Fluxos**              |                       |            
