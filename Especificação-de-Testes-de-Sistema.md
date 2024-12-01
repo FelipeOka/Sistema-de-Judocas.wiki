@@ -95,57 +95,26 @@
 | **Identificador do Caso de Teste:** | CSUE3 - Atualizar Aluno - Cenário 01 |
 |:------------------------------------|:-------------------------------------|
 | **Pré-condições:**                  | Nada                                |
-| **Ações do usuário:**               | 1. Certificar que o aluno esteja cadastrado<br>2. Executar o teste:<br>  1. Inserir o N° de registro do aluno<br>   2. Atualizar com os novos dados do aluno<br>   3. Clicar no botão "Atualizar Dados"<br>3. Verificar se o sistema atualizou os dados do aluno |
+| **Ações do usuário:**               | 1. Certificar que o aluno esteja cadastrado<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp; -Inserir o N° de registro do aluno<br>&nbsp;&nbsp;&nbsp;- Atualizar com os novos dados do aluno<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Atualizar Dados"<br>3. Verificar se o sistema atualizou os dados do aluno |
 | **Pós-condições:**                  | Nada                                |
 
 | **Identificador do Caso de Teste:** | CSUE3 - Buscar Aluno - Cenário 02 |
 |:------------------------------------|:---------------------------------|
 | **Pré-condições:**                  | Nada                            |
-| **Ações do usuário:**               | 1. Certificar que o aluno esteja cadastrado<br>2. Executar o teste:<br>   1. Clicar no botão "Procurar Aluno"<br>   2. Inserir dados já conhecidos acerca do aluno<br>   3. Clicar no botão "Buscar"<br>3. Verificar se o sistema exibe uma lista dos possíveis alunos à procura |
+| **Ações do usuário:**               | 1. Certificar que o aluno esteja cadastrado<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Procurar Aluno"<br>&nbsp;&nbsp;&nbsp;- Inserir dados já conhecidos acerca do aluno<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Buscar"<br>3. Verificar se o sistema exibe uma lista dos possíveis alunos à procura |
 | **Pós-condições:**                  | Nada                            |
 
 | **Identificador do Caso de Teste:** | CSUE3 - Atualizar Aluno - Cenário 03 |
 |:------------------------------------|:-------------------------------------|
 | **Pré-condições:**                  | Nada                                |
-| **Ações do usuário:**               | 1. Certificar que o aluno esteja cadastrado<br>2. Executar o teste:<br>   1. Inserir o N° de registro do aluno<br>   2. Inserir dados inválidos<br>   3. Clicar no botão "Atualizar Dados"<br>3. Verificar se o sistema alerta sobre o erro e solicitou a correção dos dados inseridos |
+| **Ações do usuário:**               | 1. Certificar que o aluno esteja cadastrado<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir o N° de registro do aluno<br>&nbsp;&nbsp;&nbsp;- Inserir dados inválidos<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Atualizar Dados"<br>3. Verificar se o sistema alerta sobre o erro e solicitou a correção dos dados inseridos |
 | **Pós-condições:**                  | Nada                                |
 
-
-#### Cenário 01
-
-1. Certificar que o aluno esteja cadastrado
-2. Executar o teste: 
-   1. Inserir o N° de registro do aluno
-   2. Atualizar com os novos dados do aluno
-   3. Clicar no botão "Atualizar Dados"
-3. Verificar se o sistema atualizou os dados do aluno
-
-#### Cenário 02
-
-1. Certificar que o aluno esteja cadastrado
-2. Executar o teste: 
-   1. Clicar no botão "Procurar Aluno"
-   2. Inserir dados já conhecidos acerca do aluno
-   3. Clicar no botão "Buscar"
-3. Verificar se o sistema exibe uma lista dos possíveis alunos à procura
-
-#### Cenário 03 
-
-1. Certificar que o aluno esteja cadastrado
-2. Executar o teste:
-   1. Inserir o N° de registro do aluno 
-   2. Inserir dados inválidos
-   3. Clicar no botão "Atualizar dados"
-3. Verificar se o sistema alerta sobre o erro e solicitou a correção dos dados inseridos
-
-#### Cenário 04
-
-1. Certificar que o aluno esteja cadastrado
-2. Executar o teste:
-   1. Inserir o N° de registro do aluno
-   2. Não inserir os dados obrigatórios
-   3. Clicar no botão "Atualizar Dados"
-3. Verificar se o sistema informou que os dados obrigatórios não foram fornecidos e solicitou o preenchimento dos mesmos
+| **Identificador do Caso de Teste:** | CSUE3 - Atualizar Aluno - Cenário 04 |
+|:------------------------------------|:-------------------------------------|
+| **Pré-condições:**                  | Nada                                |
+| **Ações do usuário:**               | 1. Certificar que o aluno esteja cadastrado<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir o N° de registro do aluno<br>&nbsp;&nbsp;&nbsp;- Não inserir os dados obrigatórios<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Atualizar Dados"<br>3. Verificar se o sistema informou que os dados obrigatórios não foram fornecidos e solicitou o preenchimento dos mesmos |
+| **Pós-condições:**                  | Nada                                |
 
 
 ### 2.4. CSUE4 - Adicionar Professor
@@ -168,46 +137,30 @@
 
 #### Casos de Teste
 
-| **Identificador do Caso de Teste:** |        |
-|:---------|:---------|
-| Pré-condições: |  |
-| Ações do usuário: |  |
-| Pós-condições: |  |
+| **Identificador do Caso de Teste:** | CSUE4 - Atualizar Professor - Cenário 01 |
+|:------------------------------------|:-----------------------------------------|
+| **Pré-condições:**                  | Nada                                    |
+| **Ações do usuário:**               | 1. Certificar que o professor esteja cadastrado<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir o N° de registro do professor<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Atualizar Dados"<br>3. Verificar se o sistema atualizou os dados do professor |
+| **Pós-condições:**                  | Nada                                    |
 
+| **Identificador do Caso de Teste:** | CSUE4 - Buscar Professor - Cenário 02 |
+|:------------------------------------|:--------------------------------------|
+| **Pré-condições:**                  | Nada                                 |
+| **Ações do usuário:**               | 1. Cadastrar professor<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir os dados de um professor não cadastrado<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Buscar"<br>3. Verificar se o sistema informou que não foi encontrado nenhum resultado para a busca |
+| **Pós-condições:**                  | Nada                                 |
 
-#### Cenário 1
+| **Identificador do Caso de Teste:** | CSUE4 - Atualizar Professor - Cenário 03 |
+|:------------------------------------|:-----------------------------------------|
+| **Pré-condições:**                  | Nada                                    |
+| **Ações do usuário:**               | 1. Certificar que o professor esteja cadastrado<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir o N° de registro do professor<br>&nbsp;&nbsp;&nbsp;- Inserir os dados inválidos<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Atualizar Dados"<br>3. Verificar se o sistema informou que foram inseridos dados inválidos e solicitou a correção dos mesmos |
+| **Pós-condições:**                  | Nada                                    |
 
-1. Certificar que o professor esteja cadastrado
-2. Executar o teste:
-   1. Inserir o N° de registro do professor
-   2. Clicar no botão "Atualizar Dados"
-3. Verificar se o sistema atualizou os dados do professor
+| **Identificador do Caso de Teste:** | CSUE4 - Atualizar Professor - Cenário 04 |
+|:------------------------------------|:-----------------------------------------|
+| **Pré-condições:**                  | Nada                                    |
+| **Ações do usuário:**               | 1. Certificar que o professor esteja cadastrado<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir o N° de registro do professor<br>&nbsp;&nbsp;&nbsp;- Não inserir os dados obrigatórios<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Atualizar Dados"<br>3. Verificar se o sistema informou que os dados obrigatórios não foram fornecidos e solicitou o preenchimento dos mesmos |
+| **Pós-condições:**                  | Nada                                    |
 
-#### Cenário 2
-
-1. Cadastrar professor
-2. Executar o teste:
-   1. Inserir os dados de um professor não cadastrado
-   2. Clicar no botão "Buscar"
-3. Verificar se o sistema informou que não foi encontrado nenhum resultado para a busca
-
-#### Cenário 3
-
-1. Certificar que o professor esteja cadastrado
-2. Executar o teste:
-   1. Inserir o N° de registro do professor
-   2. Inserir os dados inválidos
-   3. Clicar no botão "Atualizar Dados"
-3. Verificar se o sistema informou que foram inseridos dados inválidos e solicitou a correção dos mesmos
-
-#### Cenário 4
-
-1. Certificar que o professor esteja cadastrado
-2. Executar o teste:
-   1. Inserir N° de registro do professor
-   2. Não inserir os dados obrigatórios
-   3. Clicar no botão "Atualizar Dados"
-3. Verificar se o sistema informou que os dados obrigatórios não foram fornecidos e solicitou o preenchimento dos mesmos
 
 ### 2.5. CSUE5 - Buscar Professor
 
@@ -227,27 +180,18 @@
 
 #### Casos de Teste
 
-| **Identificador do Caso de Teste:** |        |
-|:---------|:---------|
-| Pré-condições: |  |
-| Ações do usuário: |  |
-| Pós-condições: |  |
+| **Identificador do Caso de Teste:** | CSUE5 - Buscar Professor - Cenário 01 |
+|:------------------------------------|:--------------------------------------|
+| **Pré-condições:**                  | Nada                                 |
+| **Ações do usuário:**               | 1. Certificar que o professor esteja cadastrado<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir os dados de um professor<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Buscar"<br>3. Verificar se o sistema exibiu a lista dos possíveis professores |
+| **Pós-condições:**                  | Nada                                 |
 
-#### Cenário 01 
+| **Identificador do Caso de Teste:** | CSUE5 - Buscar Professor - Cenário 02 |
+|:------------------------------------|:--------------------------------------|
+| **Pré-condições:**                  | Nada                                 |
+| **Ações do usuário:**               | 1. Buscar por um professor inexistente<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir os dados de um professor não cadastrado<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Buscar"<br>3. Verificar se o sistema informou que nenhum professor foi encontrado com os dados fornecidos |
+| **Pós-condições:**                  | Nada                                 |
 
-1. Certificar que o professor esteja cadastrado
-2. Executar o teste:
-   1. Inserir os dados de um professor
-   2. Clicar no botão "Buscar"
-3. Verificar se o sistema exibiu a lista dos possíveis professores
-
-#### Cenário 02
-
-1. Buscar por um professor inexistente
-2. Executar o teste:
-   1. Inserir os dados de um professor não cadastrado
-   2. Clicar no botão "Buscar"
-3. Verificar se o sistema informou que nenhum professor foi encontrado com os dados fornecidos
 
 ### 2.6. CSUE6 - Atualizar Professor
 
@@ -269,48 +213,29 @@
 
 #### Casos de Teste
 
-| **Identificador do Caso de Teste:** |        |
-|:---------|:---------|
-| Pré-condições: |  |
-| Ações do usuário: |  |
-| Pós-condições: |  |
+| **Identificador do Caso de Teste:** | CSUE6 - Atualizar Professor - Cenário 01 |
+|:------------------------------------|:----------------------------------------|
+| **Pré-condições:**                  | Nada                                   |
+| **Ações do usuário:**               | 1. Certificar que o professor esteja cadastrado<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir o N° de registro do professor<br>&nbsp;&nbsp;&nbsp;- Atualizar com os novos dados do professor<br>   &nbsp;&nbsp;&nbsp;- Clicar no botão "Atualizar Dados"<br>3. Verificar se o sistema atualizou os dados do professor |
+| **Pós-condições:**                  | Nada                                   |
 
+| **Identificador do Caso de Teste:** | CSUE6 - Atualizar Professor - Cenário 02 |
+|:------------------------------------|:----------------------------------------|
+| **Pré-condições:**                  | Nada                                   |
+| **Ações do usuário:**               | 1. Certificar que o professor esteja cadastrado<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Procurar Professor"<br>&nbsp;&nbsp;&nbsp;- Inserir dados já conhecidos acerca do professor<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Buscar"<br>3. Verificar se o sistema exibe uma lista dos possíveis professores à procura |
+| **Pós-condições:**                  | Nada                                   |
 
-#### Cenário 01
+| **Identificador do Caso de Teste:** | CSUE6 - Atualizar Professor - Cenário 03 |
+|:------------------------------------|:----------------------------------------|
+| **Pré-condições:**                  | Nada                                   |
+| **Ações do usuário:**               | 1. Certificar que o professor esteja cadastrado<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir o N° de registro do professor<br>&nbsp;&nbsp;&nbsp;- Inserir dados inválidos<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Atualizar dados"<br>3. Verificar se o sistema alerta sobre o erro e solicitou a correção dos dados inseridos |
+| **Pós-condições:**                  | Nada                                   |
 
-1. Certificar que o professor esteja cadastrado
-2. Executar o teste: 
-   1. Inserir o N° de registro do professor
-   2. Atualizar com os novos dados do professor
-   4. Clicar no botão "Atualizar Dados"
-3. Verificar se o sistema atualizou os dados do professor
-
-#### Cenário 02
-
-1. Certificar que o professor esteja cadastrado
-2. Executar o teste: 
-   1. Clicar no botão "Procurar Professor"
-   2. Inserir dados já conhecidos acerca do professor
-   3. Clicar no botão "Buscar"
-3. Verificar se o sistema exibe uma lista dos possíveis professores à procura
-
-#### Cenário 03 
-
-1. Certificar que o professor esteja cadastrado
-2. Executar o teste:
-   1. Inserir o N° de registro do professor
-   2. Inserir dados inválidos
-   3. Clicar no botão "Atualizar dados"
-3. Verificar se o sistema alerta sobre o erro e solicitou a correção dos dados inseridos
-
-#### Cenário 04
-
-1. Certificar que o professor esteja cadastrado
-2. Executar o teste:
-   1. Inserir o N° de registro do professor
-   2. Não inserir os dados obrigatórios
-   3. Clicar no botão "Atualizar Dados"
-3. Verificar se o sistema informou que os dados obrigatórios não foram fornecidos e solicitou o preenchimento dos mesmos
+| **Identificador do Caso de Teste:** | CSUE6 - Atualizar Professor - Cenário 04 |
+|:------------------------------------|:----------------------------------------|
+| **Pré-condições:**                  | Nada                                   |
+| **Ações do usuário:**               | 1. Certificar que o professor esteja cadastrado<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir o N° de registro do professor<br>&nbsp;&nbsp;&nbsp;- Não inserir os dados obrigatórios<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Atualizar Dados"<br>3. Verificar se o sistema informou que os dados obrigatórios não foram fornecidos e solicitou o preenchimento dos mesmos |
+| **Pós-condições:**                  | Nada                                   |
 
 
 ### 2.7. CSUE7 - Adicionar Entidade
@@ -332,11 +257,24 @@
 
 #### Casos de Teste
 
-| **Identificador do Caso de Teste:** |        |
-|:---------|:---------|
-| Pré-condições: |  |
-| Ações do usuário: |  |
-| Pós-condições: |  |
+| **Identificador do Caso de Teste:** | CSUE7 - Cadastro de Entidade - Cenário 1 |
+|:------------------------------------|:----------------------------------------|
+| **Pré-condições:**                  | Nada                                   |
+| **Ações do usuário:**               | 1. Certificar que a entidade não esteja previamente cadastrada<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir os dados válidos<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Confirmar cadastro"<br>3. Verificar se o sistema confirmou o cadastro da entidade |
+| **Pós-condições:**                  | Nada                                   |
+
+| **Identificador do Caso de Teste:** | CSUE7 - Cadastro de Entidade - Cenário 2 |
+|:------------------------------------|:----------------------------------------|
+| **Pré-condições:**                  | Nada                                   |
+| **Ações do usuário:**               | 1. Certificar que a entidade não esteja previamente cadastrada<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir dados inválidos.<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Confirmar cadastro"<br>3. Verificar se o sistema alerta sobre o erro e solicitou os dados válidos |
+| **Pós-condições:**                  | Nada                                   |
+
+| **Identificador do Caso de Teste:** | CSUE7 - Cadastro de Entidade - Cenário 3 |
+|:------------------------------------|:----------------------------------------|
+| **Pré-condições:**                  | Nada                                   |
+| **Ações do usuário:**               | 1. Certificar que a entidade não esteja previamente cadastrada<br>2. Executar o teste com dados obrigatórios da entidade incompletos:<br>&nbsp;&nbsp;&nbsp;- Inserir dados incompletos<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Confirmar cadastro"<br>3. Verificar se o sistema informou que os dados obrigatórios não foram fornecidos e solicitou o preenchimento dos mesmos |
+| **Pós-condições:**                  | Nada                                   |
+
 
 ##### Cenário 1
 1. Certificar que a entidade não esteja previamente cadastrada
