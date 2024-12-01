@@ -87,7 +87,7 @@
 3. Verificar se o sistema exibiu a lista dos possíveis alunos
 
 #### Cenário 02
-1. Buscar um aluno inexistente
+1. Buscar por um aluno inexistente
 2. Executar o teste: 
    1. Inserir dados de um aluno não cadastrado
    2. Clicar no botão "Buscar"
@@ -155,7 +155,7 @@
 2. Executar o teste:
    1. Inserir número de registro do aluno
    2. Não inserir os dados obrigatórios
-   3. Clicar em "Atualizar Dados"
+   3. Clicar no botão "Atualizar Dados"
 3. Verificar se o sistema alerta sobre o erro e solicita os dados obrigatórios
 
 
@@ -169,7 +169,6 @@
 | Cenário 02   | Fluxo principal                      | Fluxo alternativo 4.4.a |
 | Cenário 03   | Fluxo principal                      | Fluxo alternativo 7.a |
 | Cenário 04   | Fluxo principal                      | Fluxo alternativo 7.b |
-
 
 #### Tabela de Decisão
 
@@ -185,4 +184,80 @@
 | Pré-condições: |  |
 | Ações do usuário: |  |
 | Pós-condições: |  |
+
+
+#### Cenário 1
+
+1. Confirmar que o professor esteja cadastrado
+2. Executar o teste:
+   - Inserir o N° de registro do professor
+   - Clicar no botão "Atualizar Dados"
+3. Verificar se o sistema atualizou os dados do professor
+
+#### Cenário 2
+
+1. Cadastrar professor
+2. Executar o teste:
+   - Inserir os dados de um professor não cadastrado
+   - Clicar no botão "Buscar"
+3. Verificar se o sistema informou que não foi encontrado nenhum resultado para a busca
+
+#### Cenário 3
+
+1. Confirmar que o professor esteja cadastrado
+2. Executar o teste:
+   - Inserir o N° de registro do professor
+   - Inserir os dados inválidos
+   - Clicar no botão "Atualizar Dados"
+3. Verificar se o sistema informou que foram inseridos dados inválidos e solicitou a correção dos mesmos
+
+#### Cenário 4
+
+1. Confirmar que o professor esteja cadastrado
+2. Executar o teste:
+   - Inserir N° de registro do professor
+   - Não inserir os dados obrigatórios
+   - Clicar no botão "Atualizar Dados"
+3. Verificar se o sistema informou que os dados obrigatórios não foram fornecidos e solicitou a correção dos mesmos
+
+### 2.5. CSU | E5 - Buscar Professor
+
+
+#### Tabela de Cenários
+
+| **Cenários** | **Sequência de Fluxos**              |                       |            
+|:-------------|:------------------------------------:|:---------------------:|
+| Cenário 01   | Fluxo principal                      |                       |
+| Cenário 02   | Fluxo principal                      | Fluxo alternativo 4.a |
+
+#### Tabela de Decisão
+
+| **Cenários** | **Cenário 01** | **Cenário 02** |            
+|:----------|:---------|:----------|
+| Dados do Aluno | Encontrados | Não encontrados |
+| Pós-condição | Exibe dados do professor |Erro: Não foi encontrado nenhum professor <br> O sistema solicita uma nova busca |
+
+#### Casos de Teste
+
+| **Identificador do Caso de Teste:** |        |
+|:---------|:---------|
+| Pré-condições: |  |
+| Ações do usuário: |  |
+| Pós-condições: |  |
+
+#### Cenário 01 
+
+1. Confirmar que o professor esteja cadastrado
+2. Executar o teste:
+   - Inserir os dados de um professor
+   - Clicar no botão "Buscar"
+3. Verificar se o sistema exibiu a lista dos possíveis professores
+
+#### Cenário 02
+
+1. Buscar por um professor inexistente
+2. Executar o teste:
+   - Inserir os dados de um professor não cadastrado
+   - Clicar no botão "Buscar"
+3. Verificar se o sistema informou que nenhum professor foi encontrado com os dados fornecidos
 
