@@ -190,34 +190,34 @@
 
 1. Confirmar que o professor esteja cadastrado
 2. Executar o teste:
-   - Inserir o N° de registro do professor
-   - Clicar no botão "Atualizar Dados"
+   1. Inserir o N° de registro do professor
+   2. Clicar no botão "Atualizar Dados"
 3. Verificar se o sistema atualizou os dados do professor
 
 #### Cenário 2
 
 1. Cadastrar professor
 2. Executar o teste:
-   - Inserir os dados de um professor não cadastrado
-   - Clicar no botão "Buscar"
+   1. Inserir os dados de um professor não cadastrado
+   2. Clicar no botão "Buscar"
 3. Verificar se o sistema informou que não foi encontrado nenhum resultado para a busca
 
 #### Cenário 3
 
 1. Confirmar que o professor esteja cadastrado
 2. Executar o teste:
-   - Inserir o N° de registro do professor
-   - Inserir os dados inválidos
-   - Clicar no botão "Atualizar Dados"
+   1. Inserir o N° de registro do professor
+   2. Inserir os dados inválidos
+   3. Clicar no botão "Atualizar Dados"
 3. Verificar se o sistema informou que foram inseridos dados inválidos e solicitou a correção dos mesmos
 
 #### Cenário 4
 
 1. Confirmar que o professor esteja cadastrado
 2. Executar o teste:
-   - Inserir N° de registro do professor
-   - Não inserir os dados obrigatórios
-   - Clicar no botão "Atualizar Dados"
+   1. Inserir N° de registro do professor
+   2. Não inserir os dados obrigatórios
+   3. Clicar no botão "Atualizar Dados"
 3. Verificar se o sistema informou que os dados obrigatórios não foram fornecidos e solicitou a correção dos mesmos
 
 ### 2.5. CSU | E5 - Buscar Professor
@@ -248,15 +248,15 @@
 
 1. Confirmar que o professor esteja cadastrado
 2. Executar o teste:
-   - Inserir os dados de um professor
-   - Clicar no botão "Buscar"
+   1. Inserir os dados de um professor
+   2. Clicar no botão "Buscar"
 3. Verificar se o sistema exibiu a lista dos possíveis professores
 
 #### Cenário 02
 
 1. Buscar por um professor inexistente
 2. Executar o teste:
-   - Inserir os dados de um professor não cadastrado
-   - Clicar no botão "Buscar"
+   1. Inserir os dados de um professor não cadastrado
+   2. Clicar no botão "Buscar"
 3. Verificar se o sistema informou que nenhum professor foi encontrado com os dados fornecidos
 
