@@ -276,28 +276,6 @@
 | **Pós-condições:**                  | Nada                                   |
 
 
-##### Cenário 1
-1. Certificar que a entidade não esteja previamente cadastrada
-2. Executar o teste:
-   1. Inserir os dados válidos
-   2. Clicar no botão "Confirmar cadastro"
-3. Verificar se o sistema confirmou o cadastro da entidade
-
-##### Cenário 2
-1. Certificar que a entidade não esteja previamente cadastrada
-2. Executar o teste:
-   1. Inserir dados inválidos.
-   2. Clicar no botão "Confirmar cadastro"
-3. Verificar se o sistema alerta sobre o erro e solicitou os dados válidos
-
-##### Cenário 3
-1. Certificar que a entidade não esteja previamente cadastrada
-2. Executar o teste com dados obrigatórios da entidade incompletos:
-   1. Inserir dados incompletos
-   2. Clicar no botão "Confirmar cadastro"
-3. Verificar se o sistema informou que os dados obrigatórios não foram fornecidos e solicitou o preenchimento dos mesmos
-
-
 ### 2.8. CSUE8 - Buscar Entidade
 
 #### Tabela de Cenários
@@ -316,28 +294,17 @@
 
 #### Casos de Teste
 
-| **Identificador do Caso de Teste:** |        |
-|:---------|:---------|
-| Pré-condições: |  |
-| Ações do usuário: |  |
-| Pós-condições: |  |
+| **Identificador do Caso de Teste:** | CSUE8 - Busca de Entidade - Cenário 1 |
+|:------------------------------------|:-------------------------------------|
+| **Pré-condições:**                  | Nada                                |
+| **Ações do usuário:**               | 1. Certificar que a entidade esteja cadastrada<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir os dados de uma entidade<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Buscar"<br>3. Verificar se o sistema exibiu a lista das possíveis entidades |
+| **Pós-condições:**                  | Nada                                |
 
-#### Cenário 01 
-
-1. Certificar que a entidade esteja cadastrada
-2. Executar o teste:
-   1. Inserir os dados de uma entidade
-   2. Clicar no botão "Buscar"
-3. Verificar se o sistema exibiu a lista das possíveis entidades
-
-#### Cenário 02
-
-1. Buscar por uma entidade inexistente
-2. Executar o teste:
-   1. Inserir os dados de uma entidade não cadastrada
-   2. Clicar no botão "Buscar"
-3. Verificar se o sistema informou que nenhuma entidade foi encontrada com os dados fornecidos
-
+| **Identificador do Caso de Teste:** | CSUE8 - Busca de Entidade - Cenário 2 |
+|:------------------------------------|:-------------------------------------|
+| **Pré-condições:**                  | Nada                                |
+| **Ações do usuário:**               | 1. Buscar por uma entidade inexistente<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir os dados de uma entidade não cadastrada<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Buscar"<br>3. Verificar se o sistema informou que nenhuma entidade foi encontrada com os dados fornecidos |
+| **Pós-condições:**                  | Nada                                |
 
 
 ### 2.9. CSUE9 - Atualizar Entidade
@@ -360,46 +327,26 @@
 
 #### Casos de Teste
 
-| **Identificador do Caso de Teste:** |        |
-|:---------|:---------|
-| Pré-condições: |  |
-| Ações do usuário: |  |
-| Pós-condições: |  |
+| **Identificador do Caso de Teste:** | CSUE09 - Atualizar Entidade - Cenário 1 |
+|:------------------------------------|:----------------------------------------|
+| **Pré-condições:**                  | Nada                                   |
+| **Ações do usuário:**               | 1. Certificar que a entidade esteja cadastrada<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir o N° de registro da entidade<br>&nbsp;&nbsp;&nbsp;- Atualizar com os novos dados da entidade<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Atualizar Dados"<br>3. Verificar se o sistema atualizou os dados da entidade |
+| **Pós-condições:**                  | Nada                                   |
 
+| **Identificador do Caso de Teste:** | CSUE09 - Atualizar Entidade - Cenário 2 |
+|:------------------------------------|:----------------------------------------|
+| **Pré-condições:**                  | Nada                                   |
+| **Ações do usuário:**               | 1. Certificar que a entidade esteja cadastrada<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Procurar Entidade"<br>&nbsp;&nbsp;&nbsp;- Inserir dados já conhecidos acerca da entidade<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Buscar"<br>3. Verificar se o sistema exibe uma lista das possíveis entidades à procura |
+| **Pós-condições:**                  | Nada                                   |
 
-#### Cenário 01
+| **Identificador do Caso de Teste:** | CSUE09 - Atualizar Entidade - Cenário 3 |
+|:------------------------------------|:----------------------------------------|
+| **Pré-condições:**                  | Nada                                   |
+| **Ações do usuário:**               | 1. Certificar que a entidade esteja cadastrada<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir o N° de registro da entidade<br>&nbsp;&nbsp;&nbsp;- Inserir dados inválidos<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Atualizar Dados"<br>3. Verificar se o sistema alerta sobre o erro e solicitou a correção dos dados inseridos |
+| **Pós-condições:**                  | Nada                                   |
 
-1. Certificar que a entidade esteja cadastrada
-2. Executar o teste: 
-   1. Inserir o N° de registro do entidade
-   2. Atualizar com os novos dados da entidade
-   4. Clicar no botão "Atualizar Dados"
-3. Verificar se o sistema atualizou os dados da entidade
-
-#### Cenário 02
-
-1. Certificar que a entidade esteja cadastrada
-2. Executar o teste: 
-   1. Clicar no botão "Procurar Professor"
-   2. Inserir dados já conhecidos acerca da entidade
-   3. Clicar no botão "Buscar"
-3. Verificar se o sistema exibe uma lista das possíveis entidades à procura
-
-#### Cenário 03 
-
-1. Certificar que a entidade esteja cadastrada
-2. Executar o teste:
-   1. Inserir o N° de registro do professor
-   2. Inserir dados inválidos
-   3. Clicar no botão "Atualizar dados"
-3. Verificar se o sistema alerta sobre o erro e solicitou a correção dos dados inseridos
-
-#### Cenário 04
-
-1. Certificar que a entidade esteja cadastrada
-2. Executar o teste:
-   1. Inserir o N° de registro da entidade
-   2. Não inserir os dados obrigatórios
-   3. Clicar no botão "Atualizar Dados"
-3. Verificar se o sistema informou que os dados obrigatórios não foram fornecidos e solicitou o preenchimento dos mesmos
-
+| **Identificador do Caso de Teste:** | CSUE09 - Atualizar Entidade - Cenário 4 |
+|:------------------------------------|:----------------------------------------|
+| **Pré-condições:**                  | Nada                                   |
+| **Ações do usuário:**               | 1. Certificar que a entidade esteja cadastrada<br>2. Executar o teste:<br>&nbsp;&nbsp;&nbsp;- Inserir o N° de registro da entidade<br>&nbsp;&nbsp;&nbsp;- Não inserir os dados obrigatórios<br>&nbsp;&nbsp;&nbsp;- Clicar no botão "Atualizar Dados"<br>3. Verificar se o sistema informou que os dados obrigatórios não foram fornecidos e solicitou o preenchimento dos mesmos |
+| **Pós-condições:**                  | Nada                                   |
